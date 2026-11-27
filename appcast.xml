@@ -3,6 +3,15 @@
   <channel>
     <title>Spanish Tutor</title>
     <item>
+      <title>Version 1.0.4</title>
+      <pubDate>Fri, 27 Nov 2026 21:01:21 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>New Class tab: add the link to your teacher&#x27;s notes in Settings, and each class (pictures included) becomes a lesson</li><li>Your tutor now works what you learned in class into conversations and check-ins</li><li>Some check-ins show a picture from class</li><li>Talk or write about any class with one tap</li></ul>]]></description>
+      <enclosure url="https://github.com/sidpremkumar/spanish-tutor-releases/releases/download/mac-v1.0.4/SpanishTutor-1.0.4.zip" type="application/octet-stream" sparkle:edSignature="Y2RZt8XH0SlUkj+jz947aWSsMvIRfH+GGxmTnOhD1Pi9dNArrnHOOvkxXqyRGrW2wKlf79JmkHygsev0zc52BA==" length="2620699" />
+    </item>
+    <item>
       <title>Version 1.0.3</title>
       <pubDate>Fri, 27 Nov 2026 19:14:11 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
