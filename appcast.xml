@@ -3,6 +3,15 @@
   <channel>
     <title>Spanish Tutor</title>
     <item>
+      <title>Version 1.0.8</title>
+      <pubDate>Fri, 27 Nov 2026 22:54:53 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Class notes accept the document&#x27;s browser address as well as its share link</li></ul>]]></description>
+      <enclosure url="https://github.com/sidpremkumar/spanish-tutor-releases/releases/download/mac-v1.0.8/SpanishTutor-1.0.8.zip" type="application/octet-stream" sparkle:edSignature="q7S1v/8xNZSqfY+2HWaRdFUqNLwBU4LeLNAf5f93VrJzb8RqNfNHyNaorg62Q2/QaPvM2KxigCKyEq8qfga2BA==" length="2644125" />
+    </item>
+    <item>
       <title>Version 1.0.7</title>
       <pubDate>Fri, 27 Nov 2026 22:25:33 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
