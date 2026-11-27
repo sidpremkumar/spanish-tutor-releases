@@ -3,6 +3,15 @@
   <channel>
     <title>Spanish Tutor</title>
     <item>
+      <title>Version 1.0.3</title>
+      <pubDate>Fri, 27 Nov 2026 19:14:11 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Your tutor now checks in with a question a couple of times a day, and you can reply right from the notification</li><li>Tutor replies arrive as notifications you can answer inline</li><li>The tutor works harder to keep the conversation going and get you talking</li><li>Memory remembers your upcoming plans and asks how they went</li></ul>]]></description>
+      <enclosure url="https://github.com/sidpremkumar/spanish-tutor-releases/releases/download/mac-v1.0.3/SpanishTutor-1.0.3.zip" type="application/octet-stream" sparkle:edSignature="jqcPLFJ/tZXtrphCuH85eN6rA2MeOs623E/pswot4WP9GpY91OiOC1ThcTwEXfeuFjZPxsdaMR6M8s9inbu/AQ==" length="2355569" />
+    </item>
+    <item>
       <title>Version 1.0.2</title>
       <pubDate>Fri, 27 Nov 2026 17:40:56 GMT</pubDate>
       <sparkle:version>2</sparkle:version>
