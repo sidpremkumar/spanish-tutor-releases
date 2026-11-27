@@ -3,6 +3,15 @@
   <channel>
     <title>Spanish Tutor</title>
     <item>
+      <title>Version 1.0.6</title>
+      <pubDate>Fri, 27 Nov 2026 22:18:38 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Conversations get a real name as soon as you start talking</li><li>Settings keyboard can be dismissed; tiles look right in dark mode</li></ul>]]></description>
+      <enclosure url="https://github.com/sidpremkumar/spanish-tutor-releases/releases/download/mac-v1.0.6/SpanishTutor-1.0.6.zip" type="application/octet-stream" sparkle:edSignature="5PiDGKlYFxKeronZ0sipSC3o25G997tQloqKAbsRdxb/4x6fuu8oGDBA1nQEsFTAdaTRpB5pJYYTRD7qChE8Dw==" length="2632285" />
+    </item>
+    <item>
       <title>Version 1.0.4</title>
       <pubDate>Fri, 27 Nov 2026 21:01:21 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
